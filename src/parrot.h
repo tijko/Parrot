@@ -102,6 +102,7 @@ gboolean parrot_obj_remove_watch(ParrotObject *p_obj, char *watch,
                                  DBusGMethodInvocation *ctxt);
 
 struct ParrotGDBusObj {
+    // XXX this is deprecated
     GMainLoop *mainloop;
     DBusGConnection *conn;
     DBusConnection *dconn;
